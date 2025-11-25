@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SustentApp</title>
+<link rel="stylesheet" href="css/index.css">
+<link rel="stylesheet" 
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+<main id="app">
+
+<!-- Tela: Inicial -->
+<section id="screen-home" class="screen active" aria-labelledby="home-title">
+<img src="img/logo.png" alt="Logo SustentApp" class="logo">
+<h1 id="home-title">SustentApp</h1>
+<p class="tagline">Recicle, doe e aprenda a descartar corretamente seus eletrônicos.</p>
+<button id="btn-start" class="primary">Começar</button>
+</section>
+
+
+<!-- Tela: Conteúdo -->
+<section id="screen-content" class="screen" aria-labelledby="content-title">
+<button class="back-btn" data-target="home">← Voltar</button>
+<h2 id="content-title">Guia de Lixo Eletrônico</h2>
+
+<div class="card" tabindex="0" role="button" data-topic="o-que">
+<h3>O que é lixo eletrônico?</h3>
+<p>Aparelhos eletrônicos descartados ou obsoletos que podem causar dano ambiental.</p>
+</div>
+
+<div class="card" tabindex="0" role="button" data-topic="como-descarte">
+<h3>Como descartar?</h3>
+<p>Apague seus dados, procure pontos de coleta ou doe para reutilização.</p>
+</div>
+
+<button id="btn-quiz" class="primary">Fazer Quiz</button>
+<button id="btn-map" class="secondary">Pontos de Coleta</button>
+<button id="btn-about" class="secondary">Sobre o App</button>
+</section>
+
+
+<!-- Tela: Quiz -->
+<section id="screen-quiz" class="screen" aria-labelledby="quiz-title">
+<button class="back-btn" data-target="content">← Voltar</button>
+<h2 id="quiz-title">Quiz: Você sabe descartar?</h2>
+<div id="quiz-area"></div>
+<div id="quiz-controls"></div>
+</section>
+
+
+<!-- Tela: Pontos -->
+<section id="screen-points" class="screen">
+  <button class="back-btn" data-target="content">← Voltar</button>
+  <h2>Pontos de Coleta</h2>
+
+  <p>Veja no mapa os locais próximos para descarte correto de lixo eletrônico.</p>
+
+  <div id="map" style="width:100%; height:300px; border-radius:12px;"></div>
+
+  <h3>Lista de Pontos</h3>
+  <ul id="points-list"></ul>
+</section>
+
+
+<!-- Tela: Sobre -->
+<section id="screen-about" class="screen" aria-labelledby="about-title">
+<button class="back-btn" data-target="home">← Voltar</button>
+<h2 id="about-title">Sobre e Acessibilidade</h2>
+<p>Sustentabilidade e lixo eletrônico: o descarte incorreto de aparelhos eletrônicos cresce rapidamente, gerando contaminação do solo e riscos à saúde. Muitos dispositivos ainda têm componentes reutilizáveis; porém falta informação e pontos de coleta acessíveis. O aplicativo busca conscientizar, facilitar o encaminhamento adequado e promover práticas de consumo responsável, reciclagem e doação — ampliando inclusão digital e diminuindo o impacto ambiental.</p>
+<button id="btn-increase-font">Aumentar fonte</button>
+<button id="btn-play-audio">Ouvir explicação</button>
+</section>
+
+
+<!-- Mensagem final -->
+<dialog id="final-msg">
+<h3>Obrigado por participar</h3>
+<p>Lembre-se: apagar seus dados antes de doar protege você; reciclar preserva o planeta. Seja cidadão digital responsável.</p>
+<button id="close-final">Fechar</button>
+</dialog>
+
+</main>
+
+<script src="js/index.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+</body>
+</html>
